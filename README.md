@@ -41,16 +41,15 @@
 <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=39ff14" alt="Rust">
 <img src="https://img.shields.io/badge/Kali_Linux-000000?style=for-the-badge&logo=kalilinux&logoColor=39ff14" alt="Kali Linux">
 <img src="https://img.shields.io/badge/Wireshark-000000?style=for-the-badge&logo=wireshark&logoColor=39ff14" alt="Wireshark">
-<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=39ff14" alt="Metasploit">
 <img src="https://img.shields.io/badge/Hack_The_Box-000000?style=for-the-badge&logo=hackthebox&logoColor=39ff14" alt="Hack The Box">
-<img src="https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=39ff14" alt="TryHackMe">
+
 
 <img src="https://img.shields.io/badge/📡_Telecommunications-000000?style=for-the-badge" alt="Telecommunications">
 <img src="https://img.shields.io/badge/Cisco-000000?style=for-the-badge&logo=cisco&logoColor=39ff14" alt="Cisco">
-<img src="https://img.shields.io/badge/OpenWrt-000000?style=for-the-badge&logo=openwrt&logoColor=39ff14" alt="OpenWrt">
+<img src="https://img.shields.io/badge/OpenWrt-000000?style=for-the-badge&logo=openwrt&logoColor=39ff14" 
   
 </p>
 
-```diff
-- [ process exited with code 0 ]
+```
+ [ process exited with code 0 ]
 ```
