@@ -1,4 +1,4 @@
-```bash
+```sh
 visitor@github:~$ whoami
 sonnenjov - software engineer
 
