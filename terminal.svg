@@ -55,7 +55,7 @@
     <text x="24" y="168"><tspan class="u">sonnenjov@github</tspan><tspan class="w">:</tspan><tspan class="p">~</tspan><tspan class="w">$ </tspan><tspan class="c3">uname -a</tspan></text>
     <rect class="cv" x="204" y="153" width="84" height="20" style="animation:t3 0.7s steps(8) 3.1s both"/>
   </g>
-  <text class="g o" x="24" y="190" style="animation-delay:4s">Linux sonnenjov 6.12.0 #1 SMP PREEMPT x86_64 GNU/Linux</text>
+  <text class="g o" x="24" y="190" style="animation-delay:4s">Linux sonnenjov 7.3.5-arch1-1 #1 SMP PREEMPT_DYNAMIC x86_64 GNU/Linux</text>
 
   <!-- 4: ls ~/skills -->
   <g class="g" style="animation-delay:4.4s">
