@@ -2,24 +2,24 @@
   <img src="terminal.svg" alt="sonnenjov terminal" width="760">
 </p>
 
-```diff
-+                                    _
-+  ___  ___  _ __  _ __   ___ _ __  (_) _____   __
-+ / __|/ _ \| '_ \| '_ \ / _ \ '_ \ | |/ _ \ \ / /
-+ \__ \ (_) | | | | | | |  __/ | | || | (_) \ V /
-+ |___/\___/|_| |_|_| |_|\___|_| |_|/ |\___/ \_/
-+                                 |__/
+```
+                                    _
+  ___  ___  _ __  _ __   ___ _ __  (_) _____   __
+ / __|/ _ \| '_ \| '_ \ / _ \ '_ \ | |/ _ \ \ / /
+ \__ \ (_) | | | | | | |  __/ | | || | (_) \ V /
+ |___/\___/|_| |_|_| |_|\___|_| |_|/ |\___/ \_/
+                                 |__/
 ```
 
 ### `$ tree ~/stuff-i-do`
 
-```diff
-+ sonnenjov/
-+ ├── linux/    -> daily driver, terminal, dotfiles, shell scripts
-+ ├── c/        -> systems programming, pointers, memory
-+ ├── cpp/      -> OOP, STL, performance
-+ ├── bash/     -> automating everything
-+ └── git/      -> version control
+```
+ sonnenjov/
+  ├── linux/    -> daily driver, terminal, dotfiles, shell scripts
+  ├── c/        -> systems programming, pointers, memory
+  ├── cpp/      -> OOP, STL, performance
+  ├── bash/     -> automating everything
+  └── git/      -> version control
 !
 ! 5 directories, 0 regrets
 ```
